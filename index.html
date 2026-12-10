@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <title>EDURA Inventory</title>
+    <link rel="stylesheet" href="renderer/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <img src="renderer/logo.png" alt="EDURA logo" />
+          <div>
+            <strong>EDURA</strong>
+            <span>Inventory &amp; Resources</span>
+          </div>
+        </div>
+
+        <div class="sidebar-kicker">Workspace</div>
+        <nav id="nav" class="nav" aria-label="Inventory sections"></nav>
+
+        <div class="sidebar-foot">
+          <button id="staff-button" class="staff-card" type="button">
+            <span id="staff-avatar" class="staff-avatar">?</span>
+            <span class="staff-copy">
+              <small>Staff on duty</small>
+              <strong id="staff-name">Set staff member</strong>
+              <span id="staff-email">Required for every stock change</span>
+            </span>
+          </button>
+          <div class="offline-note">
+            <span id="device-id">Local device</span>
+            <span id="last-sync">Never synced</span>
+          </div>
+          <button id="signout-button" class="staff-signout" type="button">Sign out</button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <span id="page-kicker" class="page-kicker">Inventory control</span>
+            <h1 id="page-title">Overview</h1>
+          </div>
+          <div class="topbar-actions">
+            <span id="connection" class="connection offline"><span class="dot"></span> Offline</span>
+            <button id="export-csv" class="btn btn-ghost btn-sm" type="button">Export CSV</button>
+            <button id="export-pdf" class="btn btn-ghost btn-sm" type="button">Export PDF</button>
+            <button id="sync-top" class="btn btn-primary" type="button">Sync now</button>
+          </div>
+        </header>
+
+        <section id="content" class="content" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <div id="toast-region" class="toast-region" aria-live="polite"></div>
+    <script src="renderer/renderer.js"></script>
+  </body>
+</html>
